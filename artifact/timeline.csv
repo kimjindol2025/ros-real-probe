@@ -1,0 +1,3 @@
+fix_level,dominant,observed
+0,L1,"corrupt: integrity FAIL + scan FAIL + backup propagated corruption"
+1,L2,"L1 removed-fix(rebuild): integrity ok, backup clean, but users=0/orders=500 FK orphan"
